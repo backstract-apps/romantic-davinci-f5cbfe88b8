@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: romantic-davinci-f5cbfe88b8-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: romantic-davinci-f5cbfe88b8
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
